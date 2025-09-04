@@ -1,0 +1,6 @@
+{
+    "sketch": "py32-simulation-pcal6416a.ino",
+    "board": "PY32Duino:PY32:GenF002A",
+    "configuration": "UploadSpeed=115200,ClockSourceAndFrequency=HSI8M_HCLK8M,LowSpeedClockSource=None,xserial=generic,dbg=none,opt=osstd,SupplyVoltage=3V3,BootConnection=defaule,pnum=PY32F002Ax5",
+    "output": "./build"
+}

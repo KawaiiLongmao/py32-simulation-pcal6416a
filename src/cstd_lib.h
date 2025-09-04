@@ -1,0 +1,22 @@
+#pragma once
+
+#include <cstdio>
+#include <cstdlib>
+#include <cstdint>
+#include <cstring>
+#include <cstdarg>
+#include <cinttypes>
+#include <cmath>
+#include <algorithm>
+#include <memory>
+#include <array>
+#include <vector>
+#include <unordered_map>
+#include <string>
+#include <utility>
+#include <numeric>
+#include <type_traits>
+#include <stdexcept>
+#include <limits>
+#include <optional>
+#include <functional>
